@@ -1,0 +1,14 @@
+# Override parent gitignore for Tailwind v4 source detection
+!*
+
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+
+# Misc
+.DS_Store
+*.pem
+.env*.local

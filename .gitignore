@@ -23,6 +23,13 @@ hooks/todo-enforcer.config.json
 settings.json
 settings.local.json
 
+# Include demo app
+!demo/
+!demo/**
+demo/node_modules/
+demo/.next/
+demo/out/
+
 # Include this gitignore and readme
 !.gitignore
 !README.md
